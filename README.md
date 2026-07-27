@@ -265,18 +265,6 @@ The Dynamic AI Chatbot can be used for:
 
 ---
 
-## 📸 Screenshots
-
-Add screenshots of your chatbot interface and analytics dashboard here.
-
-```markdown
-![Chatbot Interface](screenshots/chatbot.png)
-
-![Analytics Dashboard](screenshots/dashboard.png)
-```
-
----
-
 ## 👩‍💻 Author
 
 **Lahari Gadamsetty**
